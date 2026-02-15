@@ -1,2 +1,5 @@
 -r requirements-cuda.txt
 -r requirements-global.txt
+
+# Added dependency for Weights and Biases (WandB) support
+wandb==1.30.0  # Ensure to use a compatible version with your project
